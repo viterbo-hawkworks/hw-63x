@@ -4,7 +4,7 @@
 
 # HW-630 — Third-year HW-6XX build (team/class 3)
 
-**Record status:** stub — created 2026-12-25 from alumni recollection. No design files, photos, firmware, or build records have been added yet.
+**Status:** stub, from alumni recollection (2026-12-25). No files or records yet.
 
 | Quick facts | |
 |---|---|
@@ -41,7 +41,7 @@ Not yet recorded. See the [fleet register](https://github.com/viterbo-hawkworks/
 - Current condition, completeness, and location?
 - Did it fly / compete, and what happened?
 
-## What should live in this folder once found
+## What to add here
 
 - Photos (build, completed aircraft, details of avionics plate and payload interface)
 - Design reports, presentations, drawings, CAD
@@ -51,7 +51,7 @@ Not yet recorded. See the [fleet register](https://github.com/viterbo-hawkworks/
 
 ## Sources
 
-- 2026-12-25 — Jon Fortney (alumnus), initial recollection. Unverified. See [provenance](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/provenance.md).
+- Jon Fortney (alumnus), 2026-12-25. Initial recollection, unverified. See [provenance](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/provenance.md).
 
 [Handbook](https://github.com/viterbo-hawkworks/hawkworks-handbook) · [Fleet register](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/fleet-register.md) · [How to contribute](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/how-to-contribute.md)
 
